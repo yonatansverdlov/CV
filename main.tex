@@ -1,117 +1,94 @@
-\documentclass[11pt,a4paper]{article}
-
-% ---------- Packages ----------
-\usepackage[a4paper,margin=1.75cm]{geometry}
-\usepackage[T1]{fontenc}
+\documentclass[10pt,a4paper]{article}
 \usepackage[utf8]{inputenc}
-\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage{geometry}
+\geometry{margin=1in}
+\usepackage{hyperref}
 \usepackage{enumitem}
-\usepackage[hidelinks]{hyperref}
-\usepackage{xcolor}
-\usepackage{array}
-
-% ---------- Formatting ----------
-\definecolor{Accent}{HTML}{174469}
-\hypersetup{colorlinks=true,urlcolor=Accent,linkcolor=Accent}
-\pagestyle{empty}
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{2pt}
-\setlist[itemize]{leftmargin=*, itemsep=2pt, topsep=2pt, parsep=0pt}
-\newcommand{\sectiontitle}[1]{\par\vspace{7pt}{\large\bfseries\color{Accent} #1}\par\vspace{1pt}{\color{Accent}\hrule}\vspace{4pt}}
-\newcommand{\role}[2]{\textbf{#1}\hfill #2\\}
-\newcommand{\subrole}[2]{\textit{#1}\hfill\textit{#2}\\[2pt]}
-\newcommand{\me}{\textbf{Yonatan Sverdlov}}
-\newcommand{\pub}[5]{\item \href{#5}{\textbf{#1}}. #2. \textit{#3}, #4.}
 
 \begin{document}
 
-% ---------- Header / job search ----------
-{\LARGE\bfseries Yonatan Sverdlov}\\[3pt]
-{\large PhD in Mathematics \textbar{} Machine Learning Researcher}\\[5pt]
-Israel \textbar{}
-\href{mailto:yonatansverdlov276@gmail.com}{yonatansverdlov276@gmail.com} \textbar{}
-+972-54-4764271 \textbar{}
-\href{https://yonatansverdlov.github.io/Yonatan-Sverdlov/}{Personal Website} \textbar{}
-\href{https://il.linkedin.com/in/yonatan-sverdlov-857a2a402}{LinkedIn} \textbar{}
-\href{https://github.com/yonatansverdlov}{GitHub} \textbar{}
-\href{https://scholar.google.com/citations?user=M4o74roAAAAJ}{Google Scholar}
+\pagestyle{empty}
 
-% ---------- Profile ----------
-\sectiontitle{Research Profile}
-Machine learning researcher seeking full-time Research Scientist, Research Engineer, or Applied Scientist positions. Combines mathematical theory with hands-on deep learning experiments in graph and geometric learning, invariance and equivariance, representation stability, and learning from neural network weights. Six peer-reviewed conference papers at NeurIPS, ICLR, and LoG; LoG 2025 Best Paper Award.
+\begin{center}
+    {\LARGE \textbf{Yonatan Sverdlov}} \\
+    \vspace{4pt}
+    PhD in Mathematics | Machine Learning Researcher \\
+    \vspace{4pt}
+    Rehovot, Israel | \href{mailto:yonatansverdlov276@gmail.com}{yonatansverdlov276@gmail.com} | +972-54-4764271 \\
+    \href{https://github.com/}{GitHub} | \href{https://scholar.google.com/}{Google Scholar} | \href{https://il.linkedin.com/in/yonatan-sverdlov-857a2a402}{LinkedIn} | \href{https://yonatansverdlov.github.io/Yonatan-Sverdlov/}{Personal Website}
+\end{center}
 
-% ---------- Impact ----------
-\sectiontitle{Selected Research Contributions}
-\begin{itemize}
-  \item \textbf{Generalization and canonization (NeurIPS 2026):} Developed covering-number bounds comparing invariant, group-averaged, and canonized models; proved exponential complexity for lexicographic sorting versus polynomial bounds for Hilbert-curve canonization.
-  \item \textbf{Expressive and stable graph learning (ICLR / LoG 2025):} Established generic expressivity guarantees for sparse geometric MPNNs under connectivity or global-rigidity assumptions; co-developed FSW-GNN, a bi-Lipschitz, 1-WL-equivalent architecture.
-  \item \textbf{Weight-space learning (2026 preprint):} Studied finite-probe identifiability and universality and co-developed HIDDENPROBE, using hidden-layer responses for learning neural-network properties, with evaluations on MLPs and Transformers.
+\vspace{10pt}
+
+\section*{Research Profile}
+Machine learning researcher seeking full-time Research Scientist, Research Engineer, or Applied Scientist positions. Combines rigorous mathematical theory with hands-on deep learning experiments in graph and geometric learning, invariance and equivariance, representation stability, and learning from neural network weights. Six peer-reviewed conference papers at NeurIPS, ICLR, and LoG; LoG 2025 Best Paper Award.
+
+\section*{Selected Research Contributions}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Generalization and canonization (NeurIPS 2026):} Developed covering-number bounds comparing invariant, group-averaged, and canonized models; proved exponential complexity for lexicographic sorting versus polynomial bounds for Hilbert-curve canonization.
+    \item \textbf{Expressive and stable graph learning (ICLR / LoG 2025):} Established generic expressivity guarantees for sparse geometric MPNNs under connectivity or global-rigidity assumptions; co-developed FSW-GNN, a bi-Lipschitz, 1-WL-equivalent architecture.
+    \item \textbf{Weight-space learning (2026 preprint):} Studied finite-probe identifiability and universality and co-developed HIDDENPROBE, using hidden-layer responses for learning neural-network properties, evaluated on MLPs and Transformers.
 \end{itemize}
 
-% ---------- Education ----------
-\sectiontitle{Education}
-\role{Technion -- Israel Institute of Technology}{Nov 2023 -- 2026}
-\subrole{PhD in Mathematics (degree requirements completed)}{Advisor: Prof. Nadav Dym}
-\role{Weizmann Institute of Science}{Mar 2021 -- Jul 2023}
-\subrole{MSc in Mathematics and Computer Science, GPA: 93.5}{Advisor: Prof. Shimon Ullman}
-\role{Tel Aviv University}{Oct 2017 -- Dec 2020}
-\subrole{BSc in Mathematics and Computer Science, GPA: 92}{}
+\section*{Education}
+\textbf{Technion – Israel Institute of Technology} \hfill Haifa, Israel \\
+Ph.D. in Mathematics (Degree requirements completed) \hfill Nov 2023 -- 2026 \\
+\textit{Advisor:} Prof. Nadav Dym \\
+\textit{Focus:} Graph Neural Networks, Geometric Deep Learning, Invariance Theory.
 
-% ---------- Publications ----------
-\sectiontitle{Peer-Reviewed Conference Publications}
-\begin{itemize}
-  \pub{When and How to Canonize: A Generalization Perspective}{\me, Benjamin Friedman, Snir Hordan, Nadav Dym}{NeurIPS}{2026 (accepted)}{https://arxiv.org/abs/2605.11008}
-  \pub{Monotone and Separable Set Functions: Characterizations and Neural Models}{Soutrik Sarangi, \me, Nadav Dym, Abir De}{NeurIPS}{2025}{https://arxiv.org/abs/2510.23634}
-  \pub{Short-Range Oversquashing}{Yaaqov Mishayev, \me, Tal Amir, Nadav Dym}{LoG (Oral)}{2025}{https://arxiv.org/abs/2511.20406}
-  \pub{FSW-GNN: A Bi-Lipschitz WL-Equivalent Graph Neural Network}{\me, Yair Davidson, Nadav Dym, Tal Amir}{LoG}{2025}{https://arxiv.org/abs/2410.09118}
-  \pub{On the Expressive Power of Sparse Geometric MPNNs}{\me, Nadav Dym}{ICLR}{2025}{https://arxiv.org/abs/2407.02025}
-  \pub{Revisiting Multi-Permutation Equivariance through the Lens of Irreducible Representations}{\me, Ido Springer, Nadav Dym}{ICLR}{2025}{https://arxiv.org/abs/2410.06665}
+\textbf{Weizmann Institute of Science} \hfill Rehovot, Israel \\
+M.Sc. in Mathematics and Computer Science (GPA: 93.5) \hfill Mar 2021 -- Jul 2023 \\
+\textit{Advisor:} Prof. Shimon Ullman
+
+\textbf{Tel Aviv University} \hfill Tel Aviv, Israel \\
+B.Sc. in Mathematics and Computer Science (GPA: 92) \hfill Oct 2017 -- Dec 2020
+
+\section*{Peer-Reviewed Conference Publications}
+\begin{enumerate}[leftmargin=*, reversed]
+    \item \textbf{When and How to Canonize: A Generalization Perspective.} Yonatan Sverdlov, Benjamin Friedman, Snir Hordan, Nadav Dym. \textit{NeurIPS, 2026}.
+    \item \textbf{Monotone and Separable Set Functions: Characterizations and Neural Models.} Soutrik Sarangi, Yonatan Sverdlov, Nadav Dym, Abir De. \textit{NeurIPS, 2025}.
+    \item \textbf{Short-Range Oversquashing.} Yaaqov Mishayev, Yonatan Sverdlov, Tal Amir, Nadav Dym. \textit{LoG (Oral), 2025}.
+    \item \textbf{FSW-GNN: A Bi-Lipschitz WL-Equivalent Graph Neural Network.} Yonatan Sverdlov, Yair Davidson, Nadav Dym, Tal Amir. \textit{LoG, 2025}.
+    \item \textbf{On the Expressive Power of Sparse Geometric MPNNs.} Yonatan Sverdlov, Nadav Dym. \textit{ICLR, 2025}.
+    \item \textbf{Revisiting Multi-Permutation Equivariance through the Lens of Irreducible Representations.} Yonatan Sverdlov, Ido Springer, Nadav Dym. \textit{ICLR, 2025}.
+\end{enumerate}
+
+\section*{Research Experience}
+\textbf{Technion – Israel Institute of Technology} \hfill Nov 2023 -- 2026 \\
+\textit{PhD Researcher, Graph Neural Networks and Geometric Deep Learning}
+\begin{itemize}[leftmargin=*]
+    \item Developed mathematical results on graph expressivity, equivariant architectures, symmetry-aware distances, stability, and generalization; translated theory into testable neural architectures.
+    \item Designed and implemented experiments in PyTorch and PyTorch Geometric, including graph-learning, point-cloud, oversquashing, and neural-network weight-space benchmarks.
+    \item Collaborated on research leading to publications at NeurIPS, ICLR, and LoG, connecting theoretical guarantees with empirical evaluations.
 \end{itemize}
 
-\newpage
-% ---------- Research Experience ----------
-\sectiontitle{Research Experience}
-\role{Technion -- Israel Institute of Technology}{Nov 2023 -- 2026}
-\subrole{PhD Researcher}{Graph Neural Networks and Geometric Deep Learning}
-\begin{itemize}
-  \item Developed mathematical results on graph expressivity, equivariant architectures, symmetry-aware distances, stability, and generalization; translated theory into testable neural architectures.
-  \item Designed and implemented experiments in PyTorch and PyTorch Geometric, including graph-learning, point-cloud, oversquashing, and neural-network weight-space benchmarks.
-  \item Collaborated on research leading to publications at NeurIPS, ICLR, and LoG, connecting theoretical guarantees with empirical evaluations.
+\textbf{Weizmann Institute of Science} \hfill Mar 2021 -- Jul 2023 \\
+\textit{MSc Researcher, Computer Vision and Continual Learning}
+\begin{itemize}[leftmargin=*]
+    \item Developed adaptive weight modulation for rehearsal-free continual learning with zero forgetting of previously learned tasks.
+    \item Implemented and evaluated deep-vision models on continual-learning benchmarks.
 \end{itemize}
 
-\role{Weizmann Institute of Science}{Mar 2021 -- Jul 2023}
-\subrole{MSc Researcher}{Computer Vision and Continual Learning}
-\begin{itemize}
-  \item Developed adaptive weight modulation for rehearsal-free continual learning with zero forgetting of previously learned tasks.
-  \item Implemented and evaluated deep-vision models on continual-learning benchmarks.
+\section*{Preprints and Manuscripts}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Finite Probes Suffice: Identifiability and Universality for Weight-Space Learning.} Soutrik Sarangi, Yonatan Sverdlov, Adir Dayan, Haggai Maron, Nadav Dym. \textit{arXiv preprint; under review, 2026}.
+    \item \textbf{Toward Bi-Lipschitz Geometric Models.} Yonatan Sverdlov, Eitan Rosen, Nadav Dym. \textit{arXiv preprint, 2025}.
+    \item \textbf{Efficient Rehearsal Free Zero Forgetting Continual Learning using Adaptive Weight Modulation.} Yonatan Sverdlov, Shimon Ullman. \textit{arXiv preprint, 2023}.
 \end{itemize}
 
-\role{Evrideo}{Aug 2023 -- Oct 2023}
-\subrole{AI Consultant}{Applied Computer Vision}
-\begin{itemize}
-  \item Built a computer-vision proof of concept to assess the technical feasibility of an early-stage machine learning product.
+\section*{Honors and Awards}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Best Paper Award}, Learning on Graphs Conference (LoG) \hfill 2025
 \end{itemize}
 
-% ---------- Preprints ----------
-\sectiontitle{Preprints and Manuscripts}
-\begin{itemize}
-  \pub{Finite Probes Suffice: Identifiability and Universality for Weight-Space Learning}{Soutrik Sarangi, \me, Adir Dayan, Haggai Maron, Nadav Dym}{arXiv preprint; under review}{2026}{https://arxiv.org/abs/2609.33901}
-  \pub{Toward Bi-Lipschitz Geometric Models}{\me, Eitan Rosen, Nadav Dym}{arXiv preprint}{2025}{https://arxiv.org/abs/2511.11735}
-  \pub{Efficient Rehearsal Free Zero Forgetting Continual Learning using Adaptive Weight Modulation}{\me, Shimon Ullman}{arXiv preprint}{2023}{https://arxiv.org/abs/2311.15276}
+\section*{Technical Skills}
+\begin{itemize}[leftmargin=*, itemsep=2pt]
+    \item \textbf{Programming:} Python, Java, C++
+    \item \textbf{ML/Scientific Frameworks:} PyTorch, PyTorch Geometric, NumPy, SciPy
+    \item \textbf{Research Focus:} Graph Neural Networks, Geometric Deep Learning, Equivariant Models, Optimization and ML Theory
+    \item \textbf{Tools:} Git, GitHub, LaTeX, Linux/Bash
+    \item \textbf{Languages:} Hebrew (native), English (professional proficiency)
 \end{itemize}
-
-% ---------- Honors ----------
-\sectiontitle{Honors and Awards}
-\role{Best Paper Award, Learning on Graphs Conference (LoG)}{2025}
-
-% ---------- Skills ----------
-\sectiontitle{Technical Skills}
-\begin{tabular}{@{}p{3.0cm}p{12.1cm}@{}}
-\textbf{Programming} & Python, Java, C++ \\
-\textbf{ML / Scientific} & PyTorch, PyTorch Geometric, NumPy, SciPy \\
-\textbf{Research} & Graph neural networks, geometric deep learning, equivariant models, optimization and ML theory \\
-\textbf{Tools} & Git, GitHub, LaTeX, Linux/Bash \\
-\textbf{Languages} & Hebrew (native), English (professional proficiency) \\
-\end{tabular}
 
 \end{document}
